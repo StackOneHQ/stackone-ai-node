@@ -13,7 +13,7 @@ catalogs:
     '@types/node': ^22.13.5
     '@typescript/native': npm:typescript@7.0.2
     '@vitest/coverage-v8': ^4.1.0
-    hono: ^4.13.23
+    hono: ^4.13.28
     knip: ^5.72.0
     msw: ^2.10.4
     publint: ^0.3.12
@@ -44,6 +44,8 @@ minimumReleaseAgeExclude:
   - '@ai-sdk/provider-utils'
   - '@anthropic-ai/claude-agent-sdk'
   - ai
+  # GHSA-mw99-gmf7-9h45 fix, published 2026-12-22. Remove on or after 2026-12-29.
+  - 'hono@4.13.28'
 
 shellEmulator: true
 
