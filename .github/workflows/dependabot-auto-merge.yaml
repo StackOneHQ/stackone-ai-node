@@ -29,7 +29,8 @@ jobs:
         uses: lewagon/wait-on-check-action@369769072fe522a3a8a85c03c96af1e5242a1994 # v1.9.1
         with:
           ref: ${{ github.event.pull_request.head.sha }}
-          running-workflow-name: Dependabot auto-merge
+          # The action matches this against check names, so it must be the job name.
+          running-workflow-name: dependabot-auto-merge
           repo-token: ${{ secrets.GITHUB_TOKEN }}
           wait-interval: 30
 
